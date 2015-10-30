@@ -10,3 +10,5 @@ The next steps are:
 2. figure out how to configure each image/container as it starts up (right now, queue names, for example, are hand-coded)
 3. start working on resilience
 4. change the "message" from a String to something more meaningful
+5. beat on it to see what breaks
+6. refine each type of queue & exchange
