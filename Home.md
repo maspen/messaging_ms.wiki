@@ -5,6 +5,7 @@ Basic layout:
 ![](https://github.com/maspen/messaging_ms/blob/master/diagram.png)
 
 The next steps are:
+
 1. Dockerize each microservice so that it can be started as a stand-along Docker image
 2. figure out how to configure each image/container as it starts up (right now, queue names, for example, are hand-coded)
 3. start working on resilience
